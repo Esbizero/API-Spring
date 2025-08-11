@@ -6,7 +6,5 @@ public interface UsuarioService {
 
     Usuario buscarPorId(Long id);
 
-    void atualizar(Long id, Usuario usuario);
-
     void deletar(Long id);
 }
