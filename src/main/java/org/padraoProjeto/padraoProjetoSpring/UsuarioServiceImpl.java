@@ -19,7 +19,7 @@ public class UsuarioServiceImpl implements UsuarioService{
     @Override
     public Usuario buscarPorId(Long id) {
         Optional<Usuario> usuario = usuarioRepository.findById(id);
-        return usuario.get();
+        return usuario.orElse(null);
     }
 
 
